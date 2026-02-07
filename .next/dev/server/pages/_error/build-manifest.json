@@ -1,0 +1,23 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [],
+  "pages": {
+    "/_error": [
+      "static/chunks/f34a5_next_dist_compiled_4d5eae84._.js",
+      "static/chunks/f34a5_next_dist_shared_lib_f1803bca._.js",
+      "static/chunks/f34a5_next_dist_client_65735fcc._.js",
+      "static/chunks/f34a5_next_dist_12875a79._.js",
+      "static/chunks/f34a5_next_error_cab30236.js",
+      "static/chunks/[next]_entry_page-loader_ts_9c6e1f8d._.js",
+      "static/chunks/f34a5_react-dom_7db374a7._.js",
+      "static/chunks/f34a5_ff3cdd29._.js",
+      "static/chunks/[root-of-the-server]__41fd54b4._.js",
+      "static/chunks/Desktop_Portfolio_pages__error_2da965e7._.js",
+      "static/chunks/turbopack-Desktop_Portfolio_pages__error_59e7b050._.js"
+    ]
+  },
+  "ampFirstPages": []
+}

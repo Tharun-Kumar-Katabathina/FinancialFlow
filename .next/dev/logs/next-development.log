@@ -1,0 +1,10 @@
+[00:00:00.873] Server  LOG     ✓ Ready in 624ms
+[00:00:09.025] Server  LOG     ○ Compiling / ...
+[00:01:59.723] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:14.910] Server  LOG     ✓ Finished writing to filesystem cache in 18.6s
+[00:02:26.895] Server  LOG     ✓ Finished writing to filesystem cache in 10.5s
+[00:02:37.558] Server  LOG     ✓ Finished filesystem cache database compaction in 10.6s
+[00:03:17.121] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:36.531] Server  LOG     ○ Compiling /insights ...
+[00:04:50.892] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:37.993] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
